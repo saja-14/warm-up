@@ -36,3 +36,9 @@ console.log(cheapest([
   { name: "Cream", price: 8, stock: 2 },
   { name: "Soap", price: 5, stock: 10 }
 ]).name === "Soap");
+
+// Check 5: same price, returns the first one
+console.log(cheapest([
+  { name: "Soap", price: 5, stock: 10 },
+  { name: "Gel", price: 5, stock: 3 }
+]).name === "Soap");
