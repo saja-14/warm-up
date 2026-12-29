@@ -1,9 +1,7 @@
 function cheapest(products) {
   let best = null;
 
-  for (let i = 0; i < products.length; i++) {
-    const product = products[i];
-
+  for (const product of products) {
     if (product.stock > 0) {
       if (best === null || product.price < best.price) {
         best = product;
