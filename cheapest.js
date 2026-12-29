@@ -30,3 +30,9 @@ console.log(cheapest([
 console.log(cheapest([
   { name: "Shampoo", price: 3, stock: 0 }
 ]) === null);
+
+// Check 4: the cheapest product is not first in the list
+console.log(cheapest([
+  { name: "Cream", price: 8, stock: 2 },
+  { name: "Soap", price: 5, stock: 10 }
+]).name === "Soap");
